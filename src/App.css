@@ -1,0 +1,40 @@
+:root {
+  --text-primary: white;
+  --text-secondary: grey;
+  --background-secondary: rgb(154, 149, 186); 
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--background-secondary);
+  padding: 1rem 2rem;
+}
+
+.header-signage {
+  color: var(--text-primary);
+  letter-spacing: 1px;
+}
+
+.navlinks {
+  display: flex;
+  gap: 1rem;
+}
+
+.navlinks a {
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.navlinks a:hover {
+  color: var(--text-secondary);
+}
